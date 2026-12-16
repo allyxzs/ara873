@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
+  <rect width="360" height="240" rx="24" fill="#1d0f14"/>
+  <rect x="30" y="30" width="300" height="170" rx="8" fill="#241019" stroke="#8a6a2f" stroke-width="3"/>
+  <g>
+    <rect x="30" y="30" width="52" height="170" fill="#7f0d2e"/>
+    <rect x="42" y="30" width="12" height="170" fill="#a4133c"/>
+    <rect x="66" y="30" width="12" height="170" fill="#a4133c"/>
+    <rect x="278" y="30" width="52" height="170" fill="#7f0d2e"/>
+    <rect x="290" y="30" width="12" height="170" fill="#a4133c"/>
+    <rect x="314" y="30" width="12" height="170" fill="#a4133c"/>
+  </g>
+  <line x1="82" y1="30" x2="82" y2="200" stroke="#e8c476" stroke-width="4"/>
+  <line x1="278" y1="30" x2="278" y2="200" stroke="#e8c476" stroke-width="4"/>
+  <ellipse cx="180" cy="128" rx="62" ry="44" fill="#4a2130"/>
+  <text x="180" y="122" font-family="Georgia,serif" font-size="30" fill="#f7ead0" text-anchor="middle">♪</text>
+  <text x="180" y="152" font-family="monospace" font-size="13" fill="#c9a86a" text-anchor="middle">ARA 873</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="430" viewBox="0 0 880 430">
+<rect width="880" height="430" fill="#1d0f14"/>
+<text x="80" y="44" font-family="Georgia,serif" font-size="22" fill="#e8c476">ARA 873 · duração estimada por cena — A Noite do Farol</text>
+<rect x="122.2" y="122.6" width="103.1" height="217.4" fill="#a4133c"/>
+<text x="173.8" y="112.6" font-family="monospace" font-size="13" fill="#f3e5c3" text-anchor="middle">7,7 min</text>
+<circle cx="164.8" cy="364.0" r="6" fill="#1d0f14" stroke="#e8c476" stroke-width="2"/>
+<circle cx="182.8" cy="364.0" r="6" fill="#1d0f14" stroke="#e8c476" stroke-width="2"/>
+<text x="173.8" y="390.0" font-family="monospace" font-size="13" fill="#c9a86a" text-anchor="middle">A1.1</text>
+<rect x="309.7" y="196.0" width="103.1" height="144.0" fill="#a4133c"/>
+<text x="361.2" y="186.0" font-family="monospace" font-size="13" fill="#f3e5c3" text-anchor="middle">5,1 min</text>
+<circle cx="361.2" cy="364.0" r="6" fill="#1d0f14" stroke="#e8c476" stroke-width="2"/>
+<text x="361.2" y="390.0" font-family="monospace" font-size="13" fill="#c9a86a" text-anchor="middle">A1.2</text>
+<rect x="497.2" y="125.4" width="103.1" height="214.6" fill="#e8c476"/>
+<text x="548.8" y="115.4" font-family="monospace" font-size="13" fill="#f3e5c3" text-anchor="middle">7,6 min</text>
+<circle cx="539.8" cy="364.0" r="6" fill="#1d0f14" stroke="#e8c476" stroke-width="2"/>
+<circle cx="557.8" cy="364.0" r="6" fill="#1d0f14" stroke="#e8c476" stroke-width="2"/>
+<text x="548.8" y="390.0" font-family="monospace" font-size="13" fill="#c9a86a" text-anchor="middle">A2.1</text>
+<rect x="684.7" y="167.8" width="103.1" height="172.2" fill="#e8c476"/>
+<text x="736.2" y="157.8" font-family="monospace" font-size="13" fill="#f3e5c3" text-anchor="middle">6,1 min</text>
+<circle cx="736.2" cy="364.0" r="6" fill="#1d0f14" stroke="#e8c476" stroke-width="2"/>
+<text x="736.2" y="390.0" font-family="monospace" font-size="13" fill="#c9a86a" text-anchor="middle">A2.2</text>
+<line x1="80" y1="340" x2="830" y2="340" stroke="#e8c476" stroke-width="2"/>
+<text x="80" y="414" font-family="monospace" font-size="12" fill="#c9a86a">barras = minutos de palco estimados por cena (texto + números) · círculos = números musicais · A1.1 = ato 1, cena 1</text>
+</svg>
