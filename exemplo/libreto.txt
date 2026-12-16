@@ -1,0 +1,25 @@
+TITULO: A Noite do Farol
+ELENCO:
+- Aurora | soprano
+- Tomás | tenor
+- Capitão Rui | barítono
+- Dona Maré | mezzo-soprano
+ATO 1
+CENA 1 — O cais ao entardecer
+[Coro] \"Redes ao vento\" — Pescadores
+CAPITÃO RUI: O farol apagou outra vez, e a maré não espera ninguém.
+AURORA: Eu subo a torre, pai. Conheço cada degrau no escuro.
+[Ária] \"Degraus de pedra\" — Aurora
+CENA 2 — A torre do farol
+TOMÁS: Aurora, trouxe o óleo e a chave da sala da lâmpada.
+AURORA: Então fica. A luz volta antes da meia-noite.
+[Dueto] \"Duas chamas\" — Aurora e Tomás
+ATO 2
+CENA 1 — A tempestade
+[Coro] \"O mar se levanta\" — Pescadores e Marujos
+DONA MARÉ: Rezem, que o vento está virando a vela do mundo.
+[Ária] \"Prece da maré\" — Dona Maré
+CENA 2 — O amanhecer
+TOMÁS: A luz voltou. Olhem: o barco do capitão entrou na baía.
+CAPITÃO RUI: Minha filha acendeu o farol e a manhã inteira.
+[Ensemble] \"A luz que fica\" — Todos
